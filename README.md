@@ -85,7 +85,8 @@ The dashboard provides insights into:
 
 ## Dashboard Preview
 
-![Maven Retail Excel Dashboard](dashboard_preview.png)
+<img width="1862" height="627" alt="Screenshot 2026-08-07 221304" src="https://github.com/user-attachments/assets/d48fbf7f-8415-40ac-bc86-b676af597a18" />
+
 
 ---
 
