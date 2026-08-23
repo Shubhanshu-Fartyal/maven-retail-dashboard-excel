@@ -39,7 +39,7 @@ For Excel analysis, the relevant tables were combined into a single master datas
 
 | File | Description |
 |------|-------------|
-| `Maven_Retail_Master_Dataset.csv` | Consolidated dataset created by combining relevant information from the original retail tables |
+| `Master_Dataset.csv` | Consolidated dataset created by combining relevant information from the original retail tables |
 | `Maven_Retail_Excel_Dashboard.xlsx` | Interactive Excel dashboard containing analysis, Pivot Tables, Pivot Charts, and slicers |
 
 ---
