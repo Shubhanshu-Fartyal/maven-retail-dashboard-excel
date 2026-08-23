@@ -118,7 +118,14 @@ The dashboard provides insights into:
 ```text
 Maven-Retail-Excel-Dashboard/
 │
-├── Maven_Retail_Excel_Dashboard.xlsx
-├── Maven_Retail_Master_Dataset.csv
-├── dashboard_preview.png
+├── dataset/
+│   └── Maven_Retail_Master_Dataset.csv
+│
+├── dashboard/
+│   ├── dashboard_overview.png
+│   └── dashboard_with_filters.png
+│
+├── excel/
+│   └── Maven_Retail_Excel_Dashboard.xlsx
+│
 └── README.md
