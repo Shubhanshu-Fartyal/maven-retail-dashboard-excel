@@ -8,9 +8,13 @@ This project is designed as a standalone Excel analytics project and is also **P
 
 https://github.com/Shubhanshu-Fartyal/maven-retail-analytics-sql
 
+
+
 >**This is Part 2 of the Maven Retail End-to-End Analytics Project**
 >
 >This repository focuses specifically on transforming retail sales data into a single page Excel Dashboard.
+
+
 
 **Part 3 : Maven Retail Dashboard Power BI**
 
